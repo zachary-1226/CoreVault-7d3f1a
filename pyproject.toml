@@ -1,0 +1,10 @@
+[project]
+name = "corevault-7d3f1a"
+version = "1.0.0"
+authors = [
+  { name = "Zachary" }
+]
+description = "Private business core system"
+
+[tool.setuptools]
+packages = ["core_vault", "snippets"]

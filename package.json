@@ -1,0 +1,8 @@
+{
+  "name": "corevault-7d3f1a",
+  "version": "1.0.0",
+  "author": "Zachary",
+  "scripts": {
+    "start": "python vault.py runserver"
+  }
+}
